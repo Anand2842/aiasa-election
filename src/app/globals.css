@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-public-sans), system-ui, sans-serif;
+  --color-ink: #241a17;
+  --color-muted: #665a54;
+  --color-line: #e5dcd5;
+  --color-control: #917f76;
+  --color-wash: #faf5ef;
+  --color-brand: #8a1218;
+  --color-brand-dark: #6b0c12;
+  --color-gold: #e0a526;
+  --color-leaf: #17663a;
+  --color-marigold: #8a5200;
+  --color-marigold-wash: #fff5e0;
+  --color-danger: #b3261e;
+  --color-danger-wash: #fdf0ef;
+}
+
+@layer base {
+  html { color-scheme: light; }
+  body { @apply bg-white text-ink; }
+  :focus-visible { outline: 3px solid var(--color-brand); outline-offset: 2px; }
+  h1, h2, h3 { text-wrap: balance; }
+  dialog { margin: auto; color: var(--color-ink); }
+  dialog::backdrop { background: rgb(36 26 23 / 0.55); }
+  button { cursor: pointer; touch-action: manipulation; }
+  button:disabled { cursor: not-allowed; }
+}
+
+@layer components {
+  .btn-primary, .btn-quiet, .btn-danger { @apply inline-flex min-h-12 items-center justify-center rounded-md px-5 text-base font-semibold disabled:opacity-55; }
+  .btn-primary { @apply bg-brand text-white hover:bg-brand-dark; }
+  .btn-quiet { @apply border border-control bg-white text-ink hover:bg-wash; }
+  .btn-danger { @apply bg-danger text-white hover:brightness-90; }
+  .btn-sm { @apply min-h-10 px-3.5 text-sm; }
+  .skeleton { @apply animate-pulse rounded-md bg-line motion-reduce:animate-none; }
+  .link { @apply font-medium text-brand underline underline-offset-4 hover:text-brand-dark; }
+  .field { @apply mt-1.5 block min-h-12 w-full rounded-md border border-control bg-white px-3 py-2.5 text-base disabled:bg-wash disabled:text-muted; }
+  .label { @apply block text-sm font-semibold; }
+  .hint { @apply mt-1 text-sm text-muted; }
+  .panel { @apply rounded-lg border border-line p-5 sm:p-6; }
+  .notice { @apply rounded-md bg-wash px-4 py-3 text-base; }
+  .notice-warn { @apply rounded-md bg-marigold-wash px-4 py-3 text-base text-marigold; }
+  .notice-error { @apply rounded-md bg-danger-wash px-4 py-3 text-base text-danger; }
+  .table { @apply w-full border-collapse text-left text-sm; }
+  .table th { @apply border-b border-control px-3 py-2.5 font-semibold whitespace-nowrap; }
+  .table td { @apply border-b border-line px-3 py-3 align-top; }
+}
