@@ -1,0 +1,4 @@
+# DevMeter project config (local accounting export, not secrets)
+project_id = "b54cdf93-af56-48a4-90a7-c972bc7e4a97"
+root_path = "/Users/anand/Downloads/election"
+currency = "INR"

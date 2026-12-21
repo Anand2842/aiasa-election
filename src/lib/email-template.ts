@@ -1,6 +1,6 @@
 /** Shared look of every email: AIASA banner, serif headings, one clear action. Inline styles only, because mail apps drop the rest. */
 const serif = "Georgia,'Times New Roman',serif";
-const BANNER = "https://aiasa-election.vercel.app/aiasa-banner.png";
+const BANNER = "https://election.meetpass.live/aiasa-banner.png";
 
 export const escape = (s: string) =>
   s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);

@@ -50,3 +50,8 @@ tests/.output
 /.impeccable/
 /supabase/.temp/
 /supabase/.branches/
+
+# DevMeter local accounting exports
+.devmeter/usage.jsonl
+.devmeter/summary.json
+.devmeter/exports/
