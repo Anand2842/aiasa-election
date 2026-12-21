@@ -104,7 +104,7 @@ export function CodeSignIn(props: Props) {
         onFail={() => setError("The security check couldn't load. Check your connection, turn off any ad blocker, and reload this page.")}
       />
       <button className="btn-primary mt-4 w-full" disabled={pending || !turnstile}>
-        {pending ? "Sending your code…" : turnstile ? "Email me a code" : "Checking your browser…"}
+        {pending ? "Sending your code…" : turnstile ? "Email me a code" : "Complete the check above"}
       </button>
     </form>
   );

@@ -55,3 +55,4 @@ tests/.output
 .devmeter/usage.jsonl
 .devmeter/summary.json
 .devmeter/exports/
+/.devmeter/
